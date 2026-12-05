@@ -1,7 +1,7 @@
 {
   "common": {
     "name": "fhem",
-    "version": "3.0.0",
+    "version": "3.1.0",
     "titleLang": {
       "en": "FHEM connection",
       "de": "FHEM-Verbindung",
@@ -27,6 +27,19 @@
       "zh-cn": "FHEM"
     },
     "news": {
+      "3.1.0": {
+        "en": "The port of the FHEM server (`native.port`) is no longer listed by js-controller 8 as a port used by the instance (`common.declareUsedResources: false`)\nAdapter requires node.js >= 22.19.0 now\nAdapter requires admin >= 7.7.22 now\nAdapter requires js-controller 6.0.11 now\nDependencies have been updated",
+        "de": "Der Port des FHEM-Servers (`native.port`) wird von js-controller 8 nicht mehr als von der Instanz benutzter Port aufgeführt (`common.declareUsedResources: false`)\nDer Adapter benötigt jetzt node.js >= 22.19.0\nDer Adapter benötigt jetzt admin >= 7.7.22\nDer Adapter benötigt jetzt js-controller >= 6.0.11\nDie Abhängigkeiten wurden aktualisiert",
+        "ru": "Порт сервера FHEM (`native.port`) больше не указывается js-controller 8 как порт, используемый экземпляром (`common.declareUsedResources: false`)\nТеперь адаптеру требуется node.js >= 22.19.0\nТеперь адаптеру требуется admin >= 7.7.22\nТеперь адаптеру требуется js-controller >= 6.0.11\nЗависимости обновлены",
+        "pt": "A porta do servidor FHEM (`native.port`) não é mais listada pelo js-controller 8 como porta usada pela instância (`common.declareUsedResources: false`)\nO adaptador agora requer node.js >= 22.19.0\nO adaptador agora requer admin >= 7.7.22\nO adaptador agora requer js-controller >= 6.0.11\nAs dependências foram atualizadas",
+        "nl": "De poort van de FHEM-server (`native.port`) wordt door js-controller 8 niet langer vermeld als poort die door de instantie wordt gebruikt (`common.declareUsedResources: false`)\nDe adapter vereist nu node.js >= 22.19.0\nDe adapter vereist nu admin >= 7.7.22\nDe adapter vereist nu js-controller >= 6.0.11\nAfhankelijkheden zijn bijgewerkt",
+        "fr": "Le port du serveur FHEM (`native.port`) n'est plus répertorié par js-controller 8 comme port utilisé par l'instance (`common.declareUsedResources: false`)\nL'adaptateur nécessite désormais node.js >= 22.19.0\nL'adaptateur nécessite désormais admin >= 7.7.22\nL'adaptateur nécessite désormais js-controller >= 6.0.11\nLes dépendances ont été mises à jour",
+        "it": "La porta del server FHEM (`native.port`) non è più elencata da js-controller 8 come porta usata dall'istanza (`common.declareUsedResources: false`)\nL'adattatore ora richiede node.js >= 22.19.0\nL'adattatore ora richiede admin >= 7.7.22\nL'adattatore ora richiede js-controller >= 6.0.11\nLe dipendenze sono state aggiornate",
+        "es": "El puerto del servidor FHEM (`native.port`) ya no aparece en js-controller 8 como puerto usado por la instancia (`common.declareUsedResources: false`)\nEl adaptador ahora necesita node.js >= 22.19.0\nEl adaptador ahora necesita admin >= 7.7.22\nEl adaptador ahora necesita js-controller >= 6.0.11\nSe han actualizado las dependencias",
+        "pl": "Port serwera FHEM (`native.port`) nie jest już wymieniany przez js-controller 8 jako port używany przez instancję (`common.declareUsedResources: false`)\nAdapter wymaga teraz node.js >= 22.19.0\nAdapter wymaga teraz admin >= 7.7.22\nAdapter wymaga teraz js-controller >= 6.0.11\nZależności zostały zaktualizowane",
+        "uk": "Порт сервера FHEM (`native.port`) більше не вказується js-controller 8 як порт, який використовує екземпляр (`common.declareUsedResources: false`)\nТепер адаптеру потрібен node.js >= 22.19.0\nТепер адаптеру потрібен admin >= 7.7.22\nТепер адаптеру потрібен js-controller >= 6.0.11\nЗалежності оновлено",
+        "zh-cn": "js-controller 8 不再将 FHEM 服务器的端口（`native.port`）列为实例使用的端口（`common.declareUsedResources: false`）\n适配器现在需要 node.js >= 22.19.0\n适配器现在需要 admin >= 7.7.22\n适配器现在需要 js-controller >= 6.0.11\n依赖项已更新"
+      },
       "3.0.0": {
         "en": "NodeJS >= 18.x and js-controller >= 5 is required\n\n* Removed warning from log\n* Updated tests and dependencies",
         "de": "NodeJS >= 18.x und js-Controller >= 5 ist erforderlich\n\n* Warnung aus Protokoll entfernt\n* Aktualisierte Tests und Abhängigkeiten",
@@ -104,18 +117,6 @@
         "pl": "Refaktor\nZalecane są niektóre GitHub\nStrona internetowa JSON",
         "uk": "Рефакторинг\nВиправлено деякі проблеми GitHub\nДодано налаштування JSON",
         "zh-cn": "评 注\n处理一些吉特·海布问题\n增 编"
-      },
-      "1.6.3": {
-        "en": "fix crash case",
-        "de": "Crashfall beheben",
-        "ru": "исправить случай аварии",
-        "pt": "consertar caso de acidente",
-        "nl": "crashgeval repareren",
-        "fr": "réparer le cas de crash",
-        "it": "risolvere il caso di incidente",
-        "es": "arreglar caso de accidente",
-        "pl": "napraw przypadek awarii",
-        "zh-cn": "修复崩溃案例"
       }
     },
     "licenseInformation": {
