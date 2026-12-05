@@ -125,6 +125,7 @@
     "localLink": "http://%host%:8083",
     "platform": "Javascript/Node.js",
     "mode": "daemon",
+    "declareUsedResources": false,
     "icon": "fhem.png",
     "enabled": true,
     "compact": true,
