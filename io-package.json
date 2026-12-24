@@ -12,6 +12,7 @@
       "it": "Connessione FHEM",
       "es": "Conexión FHEM",
       "pl": "Połączenie FHEM",
+      "uk": "Підключення FHEM",
       "zh-cn": "FHEM 连接"
     },
     "desc": {
@@ -24,6 +25,7 @@
       "it": "FHEM",
       "es": "FHEM",
       "pl": "FHEM",
+      "uk": "FHEM",
       "zh-cn": "FHEM"
     },
     "news": {
@@ -123,7 +125,9 @@
       "license": "MIT",
       "type": "free"
     },
-    "localLink": "http://%host%:8083",
+    "localLinks": {
+      "_default": "http://%host%:8083"
+    },
     "platform": "Javascript/Node.js",
     "mode": "daemon",
     "declareUsedResources": false,
@@ -170,6 +174,9 @@
     "password": "",
     "prompt": "fhem>"
   },
+  "protectedNative": [
+    "password"
+  ],
   "objects": [],
   "instanceObjects": [
     {
