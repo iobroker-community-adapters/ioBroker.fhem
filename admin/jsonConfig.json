@@ -4,7 +4,7 @@
   "items": {
     "host": {
       "type": "text",
-      "label": "FHEM Telnet IP",
+      "label": "FHEM Telnet IP:",
       "xs": 12,
       "sm": 12,
       "md": 6,
@@ -13,7 +13,7 @@
     },
     "port": {
       "type": "number",
-      "label": "FHEM Telnet Port",
+      "label": "FHEM Telnet Port:",
       "min": 0,
       "max": 65535,
       "xs": 12,
@@ -25,7 +25,7 @@
     "password": {
       "newLine": true,
       "type": "password",
-      "label": "Password",
+      "label": "Password:",
       "repeat": true,
       "xs": 12,
       "sm": 12,
@@ -36,7 +36,7 @@
     "prompt": {
       "newLine": true,
       "type": "text",
-      "label": "Prompt",
+      "label": "Prompt:",
       "xs": 12,
       "sm": 12,
       "md": 9,

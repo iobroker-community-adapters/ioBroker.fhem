@@ -1,0 +1,11 @@
+{
+    "FHEM Telnet IP:": "FHEM Telnet IP",
+    "FHEM Telnet Port:": "Порт FHEM Telnet",
+    "FHEM adapter settings": "Налаштування адаптера FHEM",
+    "Password repeat:": "Повторення пароля",
+    "Password:": "Пароль",
+    "Passwords mismatch!": "Паролі не збігаються!",
+    "Prompt:": "Запрошення командного рядка",
+    "tooltip_password": "Необов'язково. Лише якщо FHEM вимагає пароль.",
+    "tooltip_prompt": "Ви можете змінити стандартне запрошення 'fhem>' на інше."
+}
