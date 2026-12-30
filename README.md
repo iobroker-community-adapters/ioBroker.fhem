@@ -53,6 +53,7 @@ Actually only following attributes are supported:
 -->
 ## Changelog
 ### **WORK IN PROGRESS**
+- (copilot) Adapter requires node.js >= 22.22.2 now
 * (GermanBluefox) Replaced the deprecated `common.localLink` with `common.localLinks` (#415)
 * (GermanBluefox) The password is now protected from access by other adapters (`protectedNative`) (#415)
 * (GermanBluefox) Added Ukrainian translations and corrected the labels in the settings dialog so that translations are found (#415)
